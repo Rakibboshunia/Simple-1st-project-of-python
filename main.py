@@ -19,6 +19,7 @@ print("The sum is: ",total)
 """
 
 #Celsius to fahrenheit project
+import utils.session
 """
 celsius=input("Enter the celsius: ")
 celsius=float(celsius)
